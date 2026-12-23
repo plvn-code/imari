@@ -19,7 +19,7 @@
   → reels (public/video) → suits rail → holiday banner (+ gift boxes) → showroom banner (map + Direct) → Instagram row.
 - Checkout: «Доставка по Україні» or «Забрати в шоурумі» (pickup); order text copied → Direct (`site.chat = "direct"`).
 - Screenshots: `node ~/Desktop/_ig/cdpshot.mjs <url> <out.png> <width> [mobile=1]` (pass `0` for desktop).
-- Not deployed yet (no GitHub/Vercel). Raw IG data: `~/Desktop/_ig/imari.json`, `research/ig.json` (captions).
+- Live: https://imari-ua.vercel.app (Vercel vladgogal) + GitHub plvn-code/imari (public); redeploy `~/Desktop/_ig/ship.sh imari imari imari-ua`. Raw IG data: `~/Desktop/_ig/imari.json`, `research/ig.json` (captions).
 
 # Client store built on the shared shop template
 
