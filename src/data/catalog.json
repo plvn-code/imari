@@ -1,0 +1,3101 @@
+{
+ "products": [
+  {
+   "slug": "suknia-amour",
+   "cat": "dresses",
+   "fabric": "satin",
+   "name": {
+    "ru": "Сукня AMOUR"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Розкішна корсетна сукня, яка підкреслює силует і закохує з першого погляду. Ідеальна посадка, ніжне драпірування, пір’я по лінії декольте та щільний сатин Lux."
+   },
+   "details": [
+    {
+     "ru": "Щільний сатин Lux"
+    },
+    {
+     "ru": "Корсетна посадка, шнурування на спинці"
+    },
+    {
+     "ru": "Довжина — на зріст 155–174 см"
+    },
+    {
+     "ru": "Кольори: чорний · червоний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dguj4KKCa3D_f2",
+      "Dguj4KKCa3D_f0",
+      "Dguj4KKCa3D_f5",
+      "Dguj4KKCa3D_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Dguj4KKCa3D_f2",
+    "Dguj4KKCa3D_f0",
+    "Dguj4KKCa3D_f5",
+    "Dguj4KKCa3D_f3"
+   ],
+   "source": "Dguj4KKCa3D",
+   "date": "2026-12-09",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-korset-chervona",
+   "cat": "dresses",
+   "fabric": "satin",
+   "name": {
+    "ru": "Корсетна сукня зі шнуруванням"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Новинка і тренд 2027: корсетний силует, виразна фактура та розкішний червоний колір. Шнурування по всій довжині дозволяє регулювати посадку й ідеально адаптувати сукню до фігури."
+   },
+   "details": [
+    {
+     "ru": "Тканина — щільний сатин LUX"
+    },
+    {
+     "ru": "Шнурування по всій довжині — посадка регулюється"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DgpK5qwId07_f0",
+      "DgpK5qwId07_f1",
+      "DgpK5qwId07_f3",
+      "DgpK5qwId07_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DgpK5qwId07_f0",
+    "DgpK5qwId07_f1",
+    "DgpK5qwId07_f3",
+    "DgpK5qwId07_f6"
+   ],
+   "source": "DgpK5qwId07",
+   "date": "2026-12-07",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-lilit",
+   "cat": "dresses",
+   "fabric": "sequin",
+   "name": {
+    "ru": "Сукня LILIT"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Коли хочеться бути тією, на яку неможливо не звернути увагу. Блиск паєток, ефектне страусине пір’я на рукавах і витончене драпірування спідниці. Ідеальний вибір для новорічної ночі та особливих моментів."
+   },
+   "details": [
+    {
+     "ru": "Паєтки, страусине пір’я на рукавах"
+    },
+    {
+     "ru": "Комфортна трикотажна підкладка"
+    },
+    {
+     "ru": "Драпірування спідниці"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "Dg3DwPrxsNc_f9",
+      "Dg3DwPrxsNc_f2",
+      "Dg3DwPrxsNc_f5",
+      "Dg3DwPrxsNc_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "Dg3DwPrxsNc_f9",
+    "Dg3DwPrxsNc_f2",
+    "Dg3DwPrxsNc_f5",
+    "Dg3DwPrxsNc_f6"
+   ],
+   "source": "Dg3DwPrxsNc",
+   "date": "2026-12-12",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-skhidni-motyvy",
+   "cat": "dresses",
+   "fabric": "jacquard",
+   "name": {
+    "ru": "Чорна сукня зі східними мотивами"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M"
+   ],
+   "lead": {
+    "ru": "Вишуканість у кожній деталі: ледь помітний квітковий принт, комір-стійка, об’ємні рукави та силует, що додає образу особливого шарму."
+   },
+   "details": [
+    {
+     "ru": "Жакард із квітковим принтом"
+    },
+    {
+     "ru": "Доступна в розмірі M"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DhEHuEmRxw4_f1",
+      "DhEHuEmRxw4_f4",
+      "DhEHuEmRxw4_f8",
+      "DhEHuEmRxw4_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DhEHuEmRxw4_f1",
+    "DhEHuEmRxw4_f4",
+    "DhEHuEmRxw4_f8",
+    "DhEHuEmRxw4_f3"
+   ],
+   "source": "DhEHuEmRxw4",
+   "date": "2026-12-17",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-z-rozrizom",
+   "cat": "dresses",
+   "fabric": "knit",
+   "name": {
+    "ru": "Сукня міді з розрізом"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Сукня, яка ніколи не втрачає актуальності: елегантний приталений силует, тонкі бретелі та витончений розріз на одну ніжку. Та сама класика, яка завжди виглядає ефектно."
+   },
+   "details": [
+    {
+     "ru": "Приталений силует"
+    },
+    {
+     "ru": "Розріз на одну ніжку"
+    },
+    {
+     "ru": "Кольори: коричневий · чорний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричневий"
+     },
+     "hex": "#6b4532",
+     "photos": [
+      "DhKX-tFPhot_f3",
+      "DhKX-tFPhot_f2",
+      "DhKX-tFPhot_f6",
+      "DhKX-tFPhot_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DhKX-tFPhot_f3",
+    "DhKX-tFPhot_f2",
+    "DhKX-tFPhot_f6",
+    "DhKX-tFPhot_f5"
+   ],
+   "source": "DhKX-tFPhot",
+   "date": "2026-12-20",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-na-zapakh",
+   "cat": "dresses",
+   "fabric": "satin",
+   "name": {
+    "ru": "Атласна сукня на запах"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Жіночність у кожній лінії: акцентні плечики, елегантне драпірування та силует на запах, який регулює посадку під ваші параметри. Щільний сатин LUX красиво тримає форму."
+   },
+   "details": [
+    {
+     "ru": "Щільний сатин LUX"
+    },
+    {
+     "ru": "Розширена розмірна сітка — на обхват стегон до 120 см"
+    },
+    {
+     "ru": "Шоколад — XS, S, M, L · шампань — XXL"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DgsxKdDsYvP_f2",
+      "DgsxKdDsYvP_f3",
+      "DgsxKdDsYvP_f4",
+      "DgsxKdDsYvP_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DgsxKdDsYvP_f2",
+    "DgsxKdDsYvP_f3",
+    "DgsxKdDsYvP_f4",
+    "DgsxKdDsYvP_f9"
+   ],
+   "source": "DgsxKdDsYvP",
+   "date": "2026-12-08",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-lyumira",
+   "cat": "dresses",
+   "fabric": "ecoleather",
+   "name": {
+    "ru": "Сукня «Люміра» STIMMA"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Must-have сезону від українського бренду STIMMA: розкішний шоколадний колір, корсетний ліф, ідеальний крій та якість, у яку закохуєшся з першої примірки."
+   },
+   "details": [
+    {
+     "ru": "Український бренд STIMMA"
+    },
+    {
+     "ru": "Наявність розміру підтвердимо в Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DgcmrgvocvX_f6",
+      "DgcmrgvocvX_f7",
+      "DgcmrgvocvX_f8",
+      "DgcmrgvocvX_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DgcmrgvocvX_f6",
+    "DgcmrgvocvX_f7",
+    "DgcmrgvocvX_f8",
+    "DgcmrgvocvX_f5"
+   ],
+   "source": "DgcmrgvocvX",
+   "date": "2026-12-02",
+   "isNew": false
+  },
+  {
+   "slug": "suknia-plechyky",
+   "cat": "dresses",
+   "fabric": "knit",
+   "name": {
+    "ru": "Сукня з акцентними плечиками"
+   },
+   "price": 1300,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Трендовий силует, виразна лінія плечей і жіночний крій, який одразу привертає увагу. Та сама сукня, коли хочеться виглядати ефектно без зайвих деталей."
+   },
+   "details": [
+    {
+     "ru": "Еластична тканина, добре тягнеться"
+    },
+    {
+     "ru": "Комфортно сідає по фігурі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DffpPstx4gQ_f6",
+      "DffpPstx4gQ_f5",
+      "DffpPstx4gQ_f9",
+      "DffpPstx4gQ_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "DffpPstx4gQ_f6",
+    "DffpPstx4gQ_f5",
+    "DffpPstx4gQ_f9",
+    "DffpPstx4gQ_f2"
+   ],
+   "source": "DffpPstx4gQ",
+   "date": "2026-11-08",
+   "isNew": false
+  },
+  {
+   "slug": "suknia-syluetna",
+   "cat": "dresses",
+   "fabric": "knit",
+   "name": {
+    "ru": "Силуетна сукня максі"
+   },
+   "price": 1120,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Силуетна сукня, яка красиво підкреслює фігуру. З корсетом образ стає ще виразнішим — жіночно, стильно й дуже ефектно."
+   },
+   "details": [
+    {
+     "ru": "Довгий рукав, розріз ззаду"
+    },
+    {
+     "ru": "Кольори: чорний · шоколадний"
+    },
+    {
+     "ru": "Корсет до сукні — 990 грн"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколадний"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DffvLyixoOm_f6",
+      "DffvLyixoOm_f2",
+      "DffvLyixoOm_f7",
+      "DffvLyixoOm_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DffvLyixoOm_f6",
+    "DffvLyixoOm_f2",
+    "DffvLyixoOm_f7",
+    "DffvLyixoOm_f3"
+   ],
+   "source": "DffvLyixoOm",
+   "date": "2026-11-08",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-skhidnyi",
+   "cat": "suits",
+   "fabric": "jacquard",
+   "name": {
+    "ru": "Костюм із настроєм Сходу"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS–S",
+    "M–L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Ніжний квітковий принт і стильний акцент — страусине пір’я, яке за бажанням можна зняти, змінюючи настрій образу. Жакет на запах із поясом і штани палаццо на м’якій резинці."
+   },
+   "details": [
+    {
+     "ru": "Пір’я на жакеті знімається"
+    },
+    {
+     "ru": "Штани палаццо на м’якій резинці — без перетискання талії"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DhQoEFvvcat_f2",
+      "DhQoEFvvcat_f0",
+      "DhQoEFvvcat_f9",
+      "DhQoEFvvcat_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DhQoEFvvcat_f2",
+    "DhQoEFvvcat_f0",
+    "DhQoEFvvcat_f9",
+    "DhQoEFvvcat_f7"
+   ],
+   "source": "DhQoEFvvcat",
+   "date": "2026-12-22",
+   "isNew": true
+  },
+  {
+   "slug": "kostium-tvid",
+   "cat": "suits",
+   "fabric": "wool",
+   "name": {
+    "ru": "Твідовий костюм: жилетка і палаццо"
+   },
+   "price": 2850,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S/M/L"
+   ],
+   "lead": {
+    "ru": "Елегантність і комфорт: жилетка на ґудзиках і декоративних застібках та штани-палаццо з еластичною резинкою позаду. Продуманий крій, який гарно сідає на різні типи фігури."
+   },
+   "details": [
+    {
+     "ru": "Розмір універсальний — S/M/L"
+    },
+    {
+     "ru": "Палаццо з резинкою позаду"
+    },
+    {
+     "ru": "Кольори: коричневий · чорний · молочний із квітковим принтом · сірий без принта"
+    }
+   ],
+   "colors": [
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричневий"
+     },
+     "hex": "#6b4532",
+     "photos": [
+      "Dgm_vftMHs-_f6",
+      "Dgm_vftMHs-_f5",
+      "Dgm_vftMHs-_f7",
+      "Dgm_vftMHs-_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dgm_vftMHs-_f6",
+    "Dgm_vftMHs-_f5",
+    "Dgm_vftMHs-_f7",
+    "Dgm_vftMHs-_f8"
+   ],
+   "source": "Dgm_vftMHs-",
+   "date": "2026-12-06",
+   "isNew": true
+  },
+  {
+   "slug": "kostium-vovna",
+   "cat": "suits",
+   "fabric": "wool",
+   "name": {
+    "ru": "Костюм із вовною: жилетка і палаццо"
+   },
+   "price": 3100,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Костюм зі щільної тканини з додаванням вовни — для стильних і теплих образів сезону. Штани палаццо з комфортною резинкою позаду та жилетка на кнопках із трендовими об’ємними кишенями."
+   },
+   "details": [
+    {
+     "ru": "Щільна тканина з додаванням вовни"
+    },
+    {
+     "ru": "Жилетка на кнопках з об’ємними кишенями"
+    },
+    {
+     "ru": "Лонг або гольф із сітки до костюма — 650 грн"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "Df2bTlrRhnj_f3",
+      "Df2bTlrRhnj_f2",
+      "Df2bTlrRhnj_f6",
+      "Df2bTlrRhnj_f9"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколадний"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "Df7vqcox_p6_f3",
+      "Df7vqcox_p6_f9",
+      "Df7vqcox_p6_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Df2bTlrRhnj_f3",
+    "Df2bTlrRhnj_f2",
+    "Df2bTlrRhnj_f6",
+    "Df2bTlrRhnj_f9",
+    "Df7vqcox_p6_f3",
+    "Df7vqcox_p6_f9",
+    "Df7vqcox_p6_f8"
+   ],
+   "source": "Df7vqcox_p6",
+   "date": "2026-11-19",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-kashemir-kant",
+   "cat": "suits",
+   "fabric": "cashmere",
+   "name": {
+    "ru": "Кашеміровий костюм із кантом"
+   },
+   "price": 2100,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S–M"
+   ],
+   "lead": {
+    "ru": "Вишуканий відтінок, тонкі лінії канту та якісна фурнітура. Кофта на блискавці й прямі штани — носіть комплектом або поєднуйте окремо."
+   },
+   "details": [
+    {
+     "ru": "М’який кашемір"
+    },
+    {
+     "ru": "Розмір універсальний S–M"
+    },
+    {
+     "ru": "Кольори: шоколадний · сірий · чорний · бежевий"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколадний"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfCgGUGCGUW_0",
+      "DfCgGUGCGUW_2",
+      "DfCgGUGCGUW_4",
+      "DfCgGUGCGUW_3",
+      "De9xmnixtm-_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DfCgGUGCGUW_0",
+    "DfCgGUGCGUW_2",
+    "DfCgGUGCGUW_4",
+    "DfCgGUGCGUW_3",
+    "De9xmnixtm-_f1"
+   ],
+   "source": "DfCgGUGCGUW",
+   "date": "2026-10-28",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-kashemir-polo",
+   "cat": "suits",
+   "fabric": "cashmere",
+   "name": {
+    "ru": "Кашеміровий костюм із коміром поло"
+   },
+   "price": 2200,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Стильна база поза часом: лаконічний крій, елегантний комірець і м’який кашемір. Комфорт, який виглядає дорого — носіть як готовий образ або поєднуйте верх і низ окремо."
+   },
+   "details": [
+    {
+     "ru": "М’який кашемір"
+    },
+    {
+     "ru": "Розміри S, M, L (червоний — універсальний S–M–L)"
+    },
+    {
+     "ru": "Молочний колір — 2100 грн"
+    },
+    {
+     "ru": "Кольори: червоний · чорний · молочний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DfAeuuhEeec_0",
+      "DfAeuuhEeec_2",
+      "DfAeuuhEeec_5",
+      "DfAeuuhEeec_9"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfIbywFkan9_0",
+      "DfIbywFkan9_1",
+      "DfIbywFkan9_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DfAeuuhEeec_0",
+    "DfAeuuhEeec_2",
+    "DfAeuuhEeec_5",
+    "DfAeuuhEeec_9",
+    "DfIbywFkan9_0",
+    "DfIbywFkan9_1",
+    "DfIbywFkan9_3"
+   ],
+   "source": "DfIbywFkan9",
+   "date": "2026-10-30",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-kashemir-alladin",
+   "cat": "suits",
+   "fabric": "cashmere",
+   "name": {
+    "ru": "Кашеміровий костюм зі штанами-алладінами"
+   },
+   "price": 2500,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S–M"
+   ],
+   "lead": {
+    "ru": "Один костюм — безліч поєднань. Лаконічний верх на блискавці легко носити з джинсами чи спідницею, а штани-алладіни вільного крою — з обтислими лонгслівами та сорочками."
+   },
+   "details": [
+    {
+     "ru": "Кашемір"
+    },
+    {
+     "ru": "Розмір універсальний S–M"
+    },
+    {
+     "ru": "Ціна за комплект"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfCimSdiPHP_1",
+      "DfCimSdiPHP_4",
+      "DfCimSdiPHP_5",
+      "De-B_5xR6qp_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DfCimSdiPHP_1",
+    "DfCimSdiPHP_4",
+    "DfCimSdiPHP_5",
+    "De-B_5xR6qp_f4"
+   ],
+   "source": "DfCimSdiPHP",
+   "date": "2026-10-28",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-flis-zip",
+   "cat": "suits",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Теплий костюм на флісі"
+   },
+   "price": 2250,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Шоколадний — колір, який робить навіть спортивний образ стильним. М’який фліс усередині, щільна тканина та зручний крій для прогулянок, подорожей і щоденних образів."
+   },
+   "details": [
+    {
+     "ru": "М’який фліс усередині"
+    },
+    {
+     "ru": "Щільна тканина"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколадний"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfIaZkYkTar_0",
+      "DfIaZkYkTar_2",
+      "DfIaZkYkTar_3",
+      "DfIaZkYkTar_4",
+      "DfFzOrNRigu_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DfIaZkYkTar_0",
+    "DfIaZkYkTar_2",
+    "DfIaZkYkTar_3",
+    "DfIaZkYkTar_4",
+    "DfFzOrNRigu_f6"
+   ],
+   "source": "DfIaZkYkTar",
+   "date": "2026-10-30",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-flis-kapiushon",
+   "cat": "suits",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Костюм на флісі з капюшоном"
+   },
+   "price": 2300,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Той самий костюм, який захочеться носити щодня: теплий фліс усередині, щільна якісна тканина та зручний капюшон."
+   },
+   "details": [
+    {
+     "ru": "Теплий фліс усередині"
+    },
+    {
+     "ru": "На моделі — S (підійде і на M)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfIZjWzkYD0_0",
+      "DfIZjWzkYD0_2",
+      "DfIZjWzkYD0_6",
+      "DfIZjWzkYD0_4"
+     ]
+    }
+   ],
+   "photos": [
+    "DfIZjWzkYD0_0",
+    "DfIZjWzkYD0_2",
+    "DfIZjWzkYD0_6",
+    "DfIZjWzkYD0_4"
+   ],
+   "source": "DfIZjWzkYD0",
+   "date": "2026-10-30",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-flis-baklazhan",
+   "cat": "suits",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Спортивний костюм на флісі"
+   },
+   "price": 2500,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Тепло зі стилем у трендовому баклажановому кольорі. Преміальна якість, м’який фліс усередині та щільна тканина для холодного сезону."
+   },
+   "details": [
+    {
+     "ru": "М’який фліс усередині"
+    },
+    {
+     "ru": "На моделі — розмір S"
+    }
+   ],
+   "colors": [
+    {
+     "id": "aubergine",
+     "name": {
+      "ru": "Баклажановий"
+     },
+     "hex": "#4a2340",
+     "photos": [
+      "DfAg2ZpEZLT_0",
+      "DfAg2ZpEZLT_5",
+      "DfAg2ZpEZLT_1",
+      "DfAg2ZpEZLT_8"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколадний"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfFt3p9R914_f5",
+      "DfFt3p9R914_f7",
+      "DfFt3p9R914_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DfAg2ZpEZLT_0",
+    "DfAg2ZpEZLT_5",
+    "DfAg2ZpEZLT_1",
+    "DfAg2ZpEZLT_8",
+    "DfFt3p9R914_f5",
+    "DfFt3p9R914_f7",
+    "DfFt3p9R914_f8"
+   ],
+   "source": "DfAg2ZpEZLT",
+   "date": "2026-10-29",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-siryi",
+   "cat": "suits",
+   "fabric": "knit",
+   "name": {
+    "ru": "Сірий костюм"
+   },
+   "price": 1990,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Для тих, хто любить стримані образи: стильний сірий відтінок, лаконічність і комфорт. Легко поєднується з кросівками, пальтом чи улюбленою курткою."
+   },
+   "details": [
+    {
+     "ru": "Кофта на блискавці та широкі штани"
+    },
+    {
+     "ru": "Розміри S–L"
+    }
+   ],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Сірий"
+     },
+     "hex": "#7d7c7a",
+     "photos": [
+      "DfF3epeRDbS_f7",
+      "DfF3epeRDbS_f1",
+      "DfF3epeRDbS_f8",
+      "DfF3epeRDbS_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DfF3epeRDbS_f7",
+    "DfF3epeRDbS_f1",
+    "DfF3epeRDbS_f8",
+    "DfF3epeRDbS_f4"
+   ],
+   "source": "DfF3epeRDbS",
+   "date": "2026-10-29",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-trykotazh",
+   "cat": "suits",
+   "fabric": "knit",
+   "name": {
+    "ru": "Трикотажний костюм"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Трикотажний костюм, який закохує з першого дотику: приємний до тіла, зручний і продуманий у крої. Ідеальний на кожен день, коли хочеться виглядати стильно без зайвих зусиль."
+   },
+   "details": [
+    {
+     "ru": "Різні кольори на вибір — покажемо в Direct"
+    },
+    {
+     "ru": "Універсальний розмір"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DgfnkghMn8U_f6",
+      "DgfnkghMn8U_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DgfnkghMn8U_f6",
+    "DgfnkghMn8U_f5"
+   ],
+   "source": "DgfnkghMn8U",
+   "date": "2026-12-03",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-na-zapakh",
+   "cat": "outer",
+   "fabric": "puff",
+   "name": {
+    "ru": "Куртка на запах з Аеро Пухом"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Стиль, комфорт і тепло в одному виробі: ефектний силует на запах із поясом і практичні кишені на магнітних застібках. Усередині — інноваційний наповнювач Аеро Пух."
+   },
+   "details": [
+    {
+     "ru": "Наповнювач Аеро Пух — тепло до −35 °C"
+    },
+    {
+     "ru": "Зносостійкість до 5 сезонів, швидко відновлює форму"
+    },
+    {
+     "ru": "Легкий, дихає, вологостійкість 94 %, гіпоалергенний"
+    },
+    {
+     "ru": "Кишені на магнітних застібках"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DhIMoQjvlz1_f1",
+      "DhIMoQjvlz1_f2",
+      "DhIMoQjvlz1_f3"
+     ]
+    },
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричневий"
+     },
+     "hex": "#6b4532",
+     "photos": [
+      "DhIMoQjvlz1_f5",
+      "DhIMoQjvlz1_f4",
+      "DhIMoQjvlz1_f6"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DhIMoQjvlz1_f8",
+      "DhIMoQjvlz1_f7",
+      "DhIMoQjvlz1_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DhIMoQjvlz1_f1",
+    "DhIMoQjvlz1_f2",
+    "DhIMoQjvlz1_f3",
+    "DhIMoQjvlz1_f5",
+    "DhIMoQjvlz1_f4",
+    "DhIMoQjvlz1_f6",
+    "DhIMoQjvlz1_f8",
+    "DhIMoQjvlz1_f7",
+    "DhIMoQjvlz1_f9"
+   ],
+   "source": "DhIMoQjvlz1",
+   "date": "2026-12-19",
+   "isNew": true
+  },
+  {
+   "slug": "shuba-manishka",
+   "cat": "outer",
+   "fabric": "fur",
+   "name": {
+    "ru": "Шуба-манішка з еко-хутра"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Розкішна фактура, м’якість і приємний об’єм. Стильна деталь, яка зробить навіть простий образ особливим — носіть із поясом поверх сукні чи гольфа."
+   },
+   "details": [
+    {
+     "ru": "Якісне штучне хутро"
+    },
+    {
+     "ru": "Розмір універсальний"
+    },
+    {
+     "ru": "Кольори: шоколадний · темний шоколад"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколадний"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "Dg94OlmouqK_f5",
+      "Dg94OlmouqK_f0",
+      "Dg94OlmouqK_f3",
+      "Dg94OlmouqK_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dg94OlmouqK_f5",
+    "Dg94OlmouqK_f0",
+    "Dg94OlmouqK_f3",
+    "Dg94OlmouqK_f9"
+   ],
+   "source": "Dg94OlmouqK",
+   "date": "2026-12-15",
+   "isNew": true
+  },
+  {
+   "slug": "kardygan-vovna",
+   "cat": "outer",
+   "fabric": "wool",
+   "name": {
+    "ru": "Подовжений кардиган із вовною"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Базова річ, що поєднує комфорт, тепло та стиль. У складі — шерсть, тому кардигани дуже теплі та затишні. Доповнить і повсякденні, і більш елегантні образи."
+   },
+   "details": [
+    {
+     "ru": "У складі шерсть"
+    },
+    {
+     "ru": "Універсальний розмір"
+    },
+    {
+     "ru": "Кольори: світло-сірий · сірий · бежевий · коричневий · молочний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DhLTeeUP4YE_f3",
+      "DhLTeeUP4YE_f4"
+     ]
+    },
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Сірий"
+     },
+     "hex": "#7d7c7a",
+     "photos": [
+      "DhLTeeUP4YE_f1"
+     ]
+    },
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричневий"
+     },
+     "hex": "#6b4532",
+     "photos": [
+      "DhLTeeUP4YE_f5",
+      "DhLTeeUP4YE_f6",
+      "DhLTeeUP4YE_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DhLTeeUP4YE_f3",
+    "DhLTeeUP4YE_f4",
+    "DhLTeeUP4YE_f1",
+    "DhLTeeUP4YE_f5",
+    "DhLTeeUP4YE_f6",
+    "DhLTeeUP4YE_f8"
+   ],
+   "source": "DhLTeeUP4YE",
+   "date": "2026-12-20",
+   "isNew": true
+  },
+  {
+   "slug": "zhaket-korychnevyi",
+   "cat": "outer",
+   "fabric": "wool",
+   "name": {
+    "ru": "Приталений жакет"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Коричневий жакет із виразними плечима — у поєднанні зі шоколадною спідницею з екошкіри та лонгслівом із напівпрозорої сітки. Класика, фактури та сміливі акценти."
+   },
+   "details": [
+    {
+     "ru": "Образ: жакет, спідниця з екошкіри, лонгслів-сітка"
+    },
+    {
+     "ru": "Ціну й розміри підкажемо в Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричневий"
+     },
+     "hex": "#6b4532",
+     "photos": [
+      "Dg-dDuvoyJ__f1",
+      "Dg-dDuvoyJ__f0",
+      "Dg-dDuvoyJ__f3",
+      "Dg-dDuvoyJ__f4"
+     ]
+    }
+   ],
+   "photos": [
+    "Dg-dDuvoyJ__f1",
+    "Dg-dDuvoyJ__f0",
+    "Dg-dDuvoyJ__f3",
+    "Dg-dDuvoyJ__f4"
+   ],
+   "source": "Dg-dDuvoyJ_",
+   "date": "2026-12-15",
+   "isNew": true
+  },
+  {
+   "slug": "svetr-romb",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Подовжений светр у ромб"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Подовжений светр на ґудзиках із трендовим принтом у ромб — стильна класика з настроєм преміального бренду. Вільний силует і безліч можливостей для поєднань."
+   },
+   "details": [
+    {
+     "ru": "Вільний силует"
+    },
+    {
+     "ru": "Універсальний розмір"
+    },
+    {
+     "ru": "Кількість обмежена"
+    }
+   ],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Сірий з бордо"
+     },
+     "hex": "#c9c9c7",
+     "photos": [
+      "Dg-ufcbxPes_f2",
+      "Dg-ufcbxPes_f5",
+      "Dg-ufcbxPes_f3",
+      "Dg-ufcbxPes_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dg-ufcbxPes_f2",
+    "Dg-ufcbxPes_f5",
+    "Dg-ufcbxPes_f3",
+    "Dg-ufcbxPes_f9"
+   ],
+   "source": "Dg-ufcbxPes",
+   "date": "2026-12-15",
+   "isNew": true
+  },
+  {
+   "slug": "svetr-kin",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Светр із принтом коня"
+   },
+   "price": 1750,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Молочний светр із виразним бордовим принтом коня — стильна деталь, яка зробить ваш образ особливим. М’який, актуальний і легко поєднується з базовими речами."
+   },
+   "details": [
+    {
+     "ru": "Лосини без штрипки до светра — 700 грн"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DgekDVOstKH_f8",
+      "DgekDVOstKH_f9",
+      "DgekDVOstKH_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DgekDVOstKH_f8",
+    "DgekDVOstKH_f9",
+    "DgekDVOstKH_f6"
+   ],
+   "source": "DgekDVOstKH",
+   "date": "2026-12-03",
+   "isNew": false
+  },
+  {
+   "slug": "svetr-gorokh",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Светр у великий горох"
+   },
+   "price": 1050,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S–L"
+   ],
+   "lead": {
+    "ru": "Великий горох — один із найефектніших принтів сезону. Светр із коміром на блискавці додає образу настрою та характеру."
+   },
+   "details": [
+    {
+     "ru": "Універсальний розмір S–L"
+    },
+    {
+     "ru": "Кольори: коричневий із рожевим горохом · червоний із червоним горохом"
+    }
+   ],
+   "colors": [
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричневий з рожевим"
+     },
+     "hex": "#6b4532",
+     "photos": [
+      "DfCewkmItTR_f1",
+      "DfCewkmItTR_f4",
+      "DfCewkmItTR_f9",
+      "DfCewkmItTR_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DfCewkmItTR_f1",
+    "DfCewkmItTR_f4",
+    "DfCewkmItTR_f9",
+    "DfCewkmItTR_f6"
+   ],
+   "source": "DfCewkmItTR",
+   "date": "2026-10-28",
+   "isNew": false
+  },
+  {
+   "slug": "svetr-miakyi",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "М’який светр"
+   },
+   "price": 950,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Жодне фото чи відео не передає, наскільки цей светр гарний у реальності: неймовірно м’який, якісний і приємний на дотик. Носіть із джинсами, штанами з екошкіри чи спідницею."
+   },
+   "details": [
+    {
+     "ru": "Преміальна якість"
+    },
+    {
+     "ru": "Універсальний розмір"
+    },
+    {
+     "ru": "Кольори: білий · чорний · лимонний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DfDM8zUEUSG_0",
+      "DfDM8zUEUSG_1",
+      "DfDM8zUEUSG_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DfDM8zUEUSG_0",
+    "DfDM8zUEUSG_1",
+    "DfDM8zUEUSG_3"
+   ],
+   "source": "DfDM8zUEUSG",
+   "date": "2026-10-28",
+   "isNew": false
+  },
+  {
+   "slug": "kofta-zamok-rubchyk",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Кофта на замку в рубчик"
+   },
+   "price": 650,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS–S"
+   ],
+   "lead": {
+    "ru": "Стильна, зручна та легко поєднується з джинсами й базовими штанами. Ідеальний варіант на кожен день."
+   },
+   "details": [
+    {
+     "ru": "Рубчик, застібка-блискавка"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DfIe3wOkUcw_0",
+      "DfIe3wOkUcw_2",
+      "DfIe3wOkUcw_1"
+     ]
+    },
+    {
+     "id": "green",
+     "name": {
+      "ru": "Зелений"
+     },
+     "hex": "#5d6b3c",
+     "photos": [
+      "DfIe3wOkUcw_4",
+      "DfIe3wOkUcw_3",
+      "DfIe3wOkUcw_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DfIe3wOkUcw_0",
+    "DfIe3wOkUcw_2",
+    "DfIe3wOkUcw_1",
+    "DfIe3wOkUcw_4",
+    "DfIe3wOkUcw_3",
+    "DfIe3wOkUcw_5"
+   ],
+   "source": "DfIe3wOkUcw",
+   "date": "2026-10-30",
+   "isNew": false
+  },
+  {
+   "slug": "kofta-pogony",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Кофта на замку зі шкіряними вставками"
+   },
+   "price": 1150,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Модель із характером: шкіряні вставки на плечах у стилі погонів, якісна фурнітура та зручна застібка на блискавці. Лаконічна, але з родзинкою."
+   },
+   "details": [
+    {
+     "ru": "Шкіряні вставки на плечах"
+    },
+    {
+     "ru": "Якісна фурнітура"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DfIdsjxkT19_1",
+      "DfIdsjxkT19_2",
+      "DfIdsjxkT19_0"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfIdsjxkT19_6",
+      "DfIdsjxkT19_4",
+      "DfIdsjxkT19_5"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколадний"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfIdsjxkT19_7",
+      "DfIdsjxkT19_8",
+      "DfIdsjxkT19_9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfIdsjxkT19_1",
+    "DfIdsjxkT19_2",
+    "DfIdsjxkT19_0",
+    "DfIdsjxkT19_6",
+    "DfIdsjxkT19_4",
+    "DfIdsjxkT19_5",
+    "DfIdsjxkT19_7",
+    "DfIdsjxkT19_8",
+    "DfIdsjxkT19_9"
+   ],
+   "source": "DfIdsjxkT19",
+   "date": "2026-10-30",
+   "isNew": false
+  },
+  {
+   "slug": "kofta-blakytna",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Кофта на замку в рубчик, блакитна"
+   },
+   "price": 850,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S–M"
+   ],
+   "lead": {
+    "ru": "Стильна база на кожен день — лаконічна, зручна й універсальна. Особливо гарно виглядає зі штанами з екошкіри та кашеміровими."
+   },
+   "details": [
+    {
+     "ru": "Кольори: блакитний · чорний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#b9cfe6",
+     "photos": [
+      "DfChZISiABY_0",
+      "DfChZISiABY_3",
+      "DfChZISiABY_1",
+      "DfChZISiABY_7"
+     ]
+    }
+   ],
+   "photos": [
+    "DfChZISiABY_0",
+    "DfChZISiABY_3",
+    "DfChZISiABY_1",
+    "DfChZISiABY_7"
+   ],
+   "source": "DfChZISiABY",
+   "date": "2026-10-28",
+   "isNew": false
+  },
+  {
+   "slug": "kofta-teddy-zebra",
+   "cat": "knit",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Кофта Teddy Zebra"
+   },
+   "price": 950,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Трендовий принт, м’яка фактура та той самий акцент, який робить образ особливим. Стильна, затишна й дуже приємна до тіла."
+   },
+   "details": [
+    {
+     "ru": "Лосини на флісі зі штрипкою — 750 грн"
+    }
+   ],
+   "colors": [
+    {
+     "id": "zebra",
+     "name": {
+      "ru": "Зебра"
+     },
+     "hex": "#8a6e5c",
+     "photos": [
+      "DffhJGCx6Ea_f5",
+      "DffhJGCx6Ea_f2",
+      "DffhJGCx6Ea_f6",
+      "DffhJGCx6Ea_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DffhJGCx6Ea_f5",
+    "DffhJGCx6Ea_f2",
+    "DffhJGCx6Ea_f6",
+    "DffhJGCx6Ea_f9"
+   ],
+   "source": "DffhJGCx6Ea",
+   "date": "2026-11-08",
+   "isNew": false
+  },
+  {
+   "slug": "fliska-zatiazhky",
+   "cat": "knit",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Флісова кофта із затяжками"
+   },
+   "price": 1050,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Затяжки з обох боків регулюють довжину: носіть оверсайз або створюйте коротший силует. Тепла, м’яка і стильна."
+   },
+   "details": [
+    {
+     "ru": "Кольори: молочний · бежевий · чорний · кемел"
+    }
+   ],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевий"
+     },
+     "hex": "#d6c2a8",
+     "photos": [
+      "Dffw2nYx6oZ_f2",
+      "Dffw2nYx6oZ_f4",
+      "Dffw2nYx6oZ_f5",
+      "Dffw2nYx6oZ_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Dffw2nYx6oZ_f2",
+    "Dffw2nYx6oZ_f4",
+    "Dffw2nYx6oZ_f5",
+    "Dffw2nYx6oZ_f3"
+   ],
+   "source": "Dffw2nYx6oZ",
+   "date": "2026-11-08",
+   "isNew": false
+  },
+  {
+   "slug": "fliska-zamok",
+   "cat": "knit",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Фліска на блискавці"
+   },
+   "price": 1050,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "М’яка, тепла та надзвичайно комфортна — саме та річ, яку захочеться брати із собою всюди."
+   },
+   "details": [
+    {
+     "ru": "Розмір універсальний"
+    },
+    {
+     "ru": "Кольори: молочний · шоколадний"
+    },
+    {
+     "ru": "Чорний комбінезон під фліску — 1260 грн"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DffnXwERQ94_f6",
+      "DffnXwERQ94_f7",
+      "DffnXwERQ94_f4",
+      "DffnXwERQ94_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DffnXwERQ94_f6",
+    "DffnXwERQ94_f7",
+    "DffnXwERQ94_f4",
+    "DffnXwERQ94_f9"
+   ],
+   "source": "DffnXwERQ94",
+   "date": "2026-11-08",
+   "isNew": false
+  },
+  {
+   "slug": "kofta-piria",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Кофта з пір’ям на рукавах"
+   },
+   "price": 1650,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Кофта на ґудзиках із ніжним пір’ям на рукавах — деталь, яка додає образу особливого шарму."
+   },
+   "details": [
+    {
+     "ru": "Кольори: молочний · коричневий · бордовий"
+    },
+    {
+     "ru": "Штани кльош з екошкіри — 1100 грн"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "Dgw8PtjImzF_f1",
+      "Dgw8PtjImzF_f0",
+      "Dgw8PtjImzF_f3",
+      "Dgw8PtjImzF_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "Dgw8PtjImzF_f1",
+    "Dgw8PtjImzF_f0",
+    "Dgw8PtjImzF_f3",
+    "Dgw8PtjImzF_f4"
+   ],
+   "source": "Dgw8PtjImzF",
+   "date": "2026-12-10",
+   "isNew": true
+  },
+  {
+   "slug": "sorochka-klitynka",
+   "cat": "knit",
+   "fabric": "flannel",
+   "name": {
+    "ru": "Картата сорочка"
+   },
+   "price": 1050,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Клітинка, яка завжди в тренді: м’яка сорочка вільного крою, з якою легко створювати стильні образи на кожен день — із лосинами чи штанами з екошкіри."
+   },
+   "details": [
+    {
+     "ru": "Натуральна тканина українського виробництва (фланель)"
+    },
+    {
+     "ru": "Універсальний розмір 42–46"
+    },
+    {
+     "ru": "Кольори: зелений · червоний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "green",
+     "name": {
+      "ru": "Зелений"
+     },
+     "hex": "#2f4a3a",
+     "photos": [
+      "DfAznL9EUJq_0",
+      "DfAznL9EUJq_3",
+      "DfAznL9EUJq_6",
+      "DfAznL9EUJq_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DfAznL9EUJq_0",
+    "DfAznL9EUJq_3",
+    "DfAznL9EUJq_6",
+    "DfAznL9EUJq_1"
+   ],
+   "source": "DfAznL9EUJq",
+   "date": "2026-10-27",
+   "isNew": false
+  },
+  {
+   "slug": "long-merezhyvo-korset",
+   "cat": "tops",
+   "fabric": "lace",
+   "name": {
+    "ru": "Мереживний лонг із корсетними застібками"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Жіночність і характер: ніжний білий мереживний лонг із корсетними застібками. Зі штанами з екошкіри у глибокому винному відтінку — контраст фактур і справді ефектний образ."
+   },
+   "details": [
+    {
+     "ru": "Лонг — XS–L"
+    },
+    {
+     "ru": "Комплект лонг + штани з екошкіри (S–M) — 2150 грн"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DhILdLWvIq0_f4",
+      "DhILdLWvIq0_f5",
+      "DhILdLWvIq0_f7",
+      "DhILdLWvIq0_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DhILdLWvIq0_f4",
+    "DhILdLWvIq0_f5",
+    "DhILdLWvIq0_f7",
+    "DhILdLWvIq0_f8"
+   ],
+   "source": "DhILdLWvIq0",
+   "date": "2026-12-19",
+   "isNew": true
+  },
+  {
+   "slug": "korset-stimma",
+   "cat": "tops",
+   "fabric": "satin",
+   "name": {
+    "ru": "Корсет STIMMA"
+   },
+   "price": 1999,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Корсет від українського бренду STIMMA — витончений акцент, який красиво підкреслює силует. З лосинами зі штрипкою — жіночно і комфортно."
+   },
+   "details": [
+    {
+     "ru": "Український бренд STIMMA"
+    },
+    {
+     "ru": "Лосини зі штрипкою (S–XL) — 800 грн: молочний, бежевий, чорний, бордо, коричневий"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "Dg3GwnpobuR_f1",
+      "Dg3GwnpobuR_f5",
+      "Dg3GwnpobuR_f6",
+      "Dg3GwnpobuR_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "Dg3GwnpobuR_f1",
+    "Dg3GwnpobuR_f5",
+    "Dg3GwnpobuR_f6",
+    "Dg3GwnpobuR_f2"
+   ],
+   "source": "Dg3GwnpobuR",
+   "date": "2026-12-12",
+   "isNew": true
+  },
+  {
+   "slug": "korset-atlasnyi",
+   "cat": "tops",
+   "fabric": "satin",
+   "name": {
+    "ru": "Атласний корсет"
+   },
+   "price": 2400,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Корсет, який закохує з першої примірки — один із найактуальніших трендів сезону. Легко стилізувати зі штанами чи спідницями."
+   },
+   "details": [
+    {
+     "ru": "Шнурування на спинці"
+    },
+    {
+     "ru": "Спідниця з екошкіри STIMMA до корсета — 1799 грн"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dgr5hzXM4sf_f1",
+      "Dgr5hzXM4sf_f2",
+      "Dgr5hzXM4sf_f5",
+      "Dgr5hzXM4sf_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Dgr5hzXM4sf_f1",
+    "Dgr5hzXM4sf_f2",
+    "Dgr5hzXM4sf_f5",
+    "Dgr5hzXM4sf_f3"
+   ],
+   "source": "Dgr5hzXM4sf",
+   "date": "2026-12-08",
+   "isNew": true
+  },
+  {
+   "slug": "komplekt-korset-spidnytsia",
+   "cat": "tops",
+   "fabric": "jacquard",
+   "name": {
+    "ru": "Комплект: корсет і спідниця"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Стильний комплект від українського бренду: корсет і спідниця з розрізом у глибокому чорному кольорі з делікатним вибитим квітковим принтом."
+   },
+   "details": [
+    {
+     "ru": "Український бренд"
+    },
+    {
+     "ru": "Можна придбати комплектом або окремо"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dg4sONyvEMe_f5",
+      "Dg4sONyvEMe_f8",
+      "Dg4sONyvEMe_f1",
+      "Dg4sONyvEMe_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "Dg4sONyvEMe_f5",
+    "Dg4sONyvEMe_f8",
+    "Dg4sONyvEMe_f1",
+    "Dg4sONyvEMe_f7"
+   ],
+   "source": "Dg4sONyvEMe",
+   "date": "2026-12-13",
+   "isNew": true
+  },
+  {
+   "slug": "long-kaminci",
+   "cat": "tops",
+   "fabric": "lace",
+   "name": {
+    "ru": "Лонг із камінцями"
+   },
+   "price": 850,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Неймовірне сяйво, яке одразу привертає увагу: лонг із напівпрозорої сітки з камінцями. Зі спідницею з екошкіри — стильно, зручно й легко."
+   },
+   "details": [
+    {
+     "ru": "Сітка з камінцями"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DgqITUkCP-0_f1",
+      "DgqITUkCP-0_f0",
+      "DgqITUkCP-0_f4",
+      "DgqITUkCP-0_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DgqITUkCP-0_f1",
+    "DgqITUkCP-0_f0",
+    "DgqITUkCP-0_f4",
+    "DgqITUkCP-0_f3"
+   ],
+   "source": "DgqITUkCP-0",
+   "date": "2026-12-07",
+   "isNew": true
+  },
+  {
+   "slug": "korset-klasychnyi",
+   "cat": "tops",
+   "fabric": "satin",
+   "name": {
+    "ru": "Корсет"
+   },
+   "price": 990,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Той самий акцент, який легко стилізувати в різних образах: із сорочками, сукнями, джинсами або спідницями. Додає образу жіночності та виразності."
+   },
+   "details": [
+    {
+     "ru": "Кольори: молочний · шоколадний · чорний"
+    },
+    {
+     "ru": "Образ на свято: лонгслів-сітка 650 + корсет 990 + штани кльош 1100 = 2740 грн"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DffiITjx9l-_f5",
+      "DffiITjx9l-_f4",
+      "DffiITjx9l-_f6",
+      "DffiITjx9l-_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DffiITjx9l-_f5",
+    "DffiITjx9l-_f4",
+    "DffiITjx9l-_f6",
+    "DffiITjx9l-_f7"
+   ],
+   "source": "DffxjTUo9XF",
+   "date": "2026-11-08",
+   "isNew": false
+  },
+  {
+   "slug": "longsliv-sitka",
+   "cat": "tops",
+   "fabric": "lace",
+   "name": {
+    "ru": "Лонгслів із сітки"
+   },
+   "price": 650,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Легкий, стильний і водночас дуже ефектний елемент образу. Ідеально поєднується як із базовими речами, так і з акцентними образами."
+   },
+   "details": [
+    {
+     "ru": "Кольори: бежевий · молочний · шоколадний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "Dffs_7XRkze_f8",
+      "Dffs_7XRkze_f9",
+      "Dffs_7XRkze_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "Dffs_7XRkze_f8",
+    "Dffs_7XRkze_f9",
+    "Dffs_7XRkze_f7"
+   ],
+   "source": "Dffs_7XRkze",
+   "date": "2026-11-08",
+   "isNew": false
+  },
+  {
+   "slug": "golf-plechyky",
+   "cat": "tops",
+   "fabric": "knit",
+   "name": {
+    "ru": "Гольф із плечиками"
+   },
+   "price": 720,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Стильна база з характером: трендові плечики формують красивий силует, горловина додає елегантності, а виріз для пальчика — стильний акцент у деталях."
+   },
+   "details": [
+    {
+     "ru": "Трикотаж «масло»"
+    },
+    {
+     "ru": "Розмір 42–46 (S, M)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "bordo",
+     "name": {
+      "ru": "Бордо"
+     },
+     "hex": "#5c1424",
+     "photos": [
+      "DfNne6wkXpQ_4",
+      "DfNne6wkXpQ_1",
+      "DfNne6wkXpQ_8"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколадний"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfAjSxQketp_9",
+      "DfAjSxQketp_11",
+      "DfAjSxQketp_7"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfAjSxQketp_4",
+      "DfAjSxQketp_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DfNne6wkXpQ_4",
+    "DfNne6wkXpQ_1",
+    "DfNne6wkXpQ_8",
+    "DfAjSxQketp_9",
+    "DfAjSxQketp_11",
+    "DfAjSxQketp_7",
+    "DfAjSxQketp_4",
+    "DfAjSxQketp_1"
+   ],
+   "source": "DfAjSxQketp",
+   "date": "2026-10-27",
+   "isNew": false
+  },
+  {
+   "slug": "top-merezhyvnyi",
+   "cat": "tops",
+   "fabric": "lace",
+   "name": {
+    "ru": "Мереживний топ"
+   },
+   "price": 700,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Тренд, який варто приміряти: стрейч-гіпюр красиво облягає фігуру, приємний до тіла та добре тягнеться. Носіть із джинсами, класичними штанами чи жакетом."
+   },
+   "details": [
+    {
+     "ru": "Стрейч-гіпюр"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfApq9CkYOc_2",
+      "DfApq9CkYOc_1",
+      "DfApq9CkYOc_7",
+      "DfApq9CkYOc_4"
+     ]
+    }
+   ],
+   "photos": [
+    "DfApq9CkYOc_2",
+    "DfApq9CkYOc_1",
+    "DfApq9CkYOc_7",
+    "DfApq9CkYOc_4"
+   ],
+   "source": "DfApq9CkYOc",
+   "date": "2026-10-27",
+   "isNew": false
+  },
+  {
+   "slug": "spidnytsia-paietky",
+   "cat": "bottoms",
+   "fabric": "sequin",
+   "name": {
+    "ru": "Міні-спідниця в золотих паєтках"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Образ, який точно не залишиться непоміченим: трендова мініспідниця в золотих паєтках, якісно виконана та з ідеальною посадкою — не підтягується під час руху."
+   },
+   "details": [
+    {
+     "ru": "Шоколадний лонгслів до спідниці — XS–3XL"
+    }
+   ],
+   "colors": [
+    {
+     "id": "gold",
+     "name": {
+      "ru": "Золото"
+     },
+     "hex": "#c8a45a",
+     "photos": [
+      "DhGRfXqokOM_f5",
+      "DhGRfXqokOM_f6",
+      "DhGRfXqokOM_f9",
+      "DhGRfXqokOM_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DhGRfXqokOM_f5",
+    "DhGRfXqokOM_f6",
+    "DhGRfXqokOM_f9",
+    "DhGRfXqokOM_f3"
+   ],
+   "source": "DhGRfXqokOM",
+   "date": "2026-12-18",
+   "isNew": true
+  },
+  {
+   "slug": "spidnytsia-shorty",
+   "cat": "bottoms",
+   "fabric": "lace",
+   "name": {
+    "ru": "Спідниця-шорти з ажуром"
+   },
+   "price": null,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Для сміливих і впевнених: чорна спідниця-шорти з ажурним верхнім шаром та ефектною задньою розпоркою. З молочним корсетом на блискавці — два контрастні кольори й оригінальний крій."
+   },
+   "details": [
+    {
+     "ru": "Корсет до образу — XS, S, M, L, XL"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DhBJKgLouPW_f3",
+      "DhBJKgLouPW_f4",
+      "DhBJKgLouPW_f8",
+      "DhBJKgLouPW_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DhBJKgLouPW_f3",
+    "DhBJKgLouPW_f4",
+    "DhBJKgLouPW_f8",
+    "DhBJKgLouPW_f5"
+   ],
+   "source": "DhBJKgLouPW",
+   "date": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "slug": "spidnytsia-stimma",
+   "cat": "bottoms",
+   "fabric": "ecoleather",
+   "name": {
+    "ru": "Спідниця з екошкіри STIMMA"
+   },
+   "price": 1799,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Спідниця міді з екошкіри українського бренду STIMMA: акцентний розріз, комфортна посадка та універсальність у поєднаннях. Якість преміальна."
+   },
+   "details": [
+    {
+     "ru": "Український бренд STIMMA"
+    },
+    {
+     "ru": "Акцентний розріз"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dgr5hzXM4sf_f6",
+      "Dgr5hzXM4sf_f4",
+      "DgqITUkCP-0_f5",
+      "DgqITUkCP-0_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "Dgr5hzXM4sf_f6",
+    "Dgr5hzXM4sf_f4",
+    "DgqITUkCP-0_f5",
+    "DgqITUkCP-0_f6"
+   ],
+   "source": "DgqITUkCP-0",
+   "date": "2026-12-07",
+   "isNew": true
+  },
+  {
+   "slug": "shtany-ekoshkira",
+   "cat": "bottoms",
+   "fabric": "ecoleather",
+   "name": {
+    "ru": "Штани з екошкіри"
+   },
+   "price": 1000,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Стильний винний відтінок, який привертає увагу. Прямі штани з високою посадкою — база, яка робить образ дорогим."
+   },
+   "details": [
+    {
+     "ru": "Довжина 114 см, внутрішній шов 85 см"
+    },
+    {
+     "ru": "Кольори: чорний · молочний · винний · шоколадний · бордо"
+    }
+   ],
+   "colors": [
+    {
+     "id": "wine",
+     "name": {
+      "ru": "Винний"
+     },
+     "hex": "#6e1427",
+     "photos": [
+      "DfNne6wkXpQ_0",
+      "DfNne6wkXpQ_2",
+      "DfNne6wkXpQ_3",
+      "DfNne6wkXpQ_7"
+     ]
+    }
+   ],
+   "photos": [
+    "DfNne6wkXpQ_0",
+    "DfNne6wkXpQ_2",
+    "DfNne6wkXpQ_3",
+    "DfNne6wkXpQ_7"
+   ],
+   "source": "DfNne6wkXpQ",
+   "date": "2026-11-01",
+   "isNew": false
+  },
+  {
+   "slug": "shtany-krokodyl",
+   "cat": "bottoms",
+   "fabric": "ecoleather",
+   "name": {
+    "ru": "Штани з екошкіри під крокодила"
+   },
+   "price": 1000,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "44–46"
+   ],
+   "lead": {
+    "ru": "Екошкіра з тисненням під крокодила — фактура, яка одразу додає образу характеру. Два кольори — два настрої."
+   },
+   "details": [
+    {
+     "ru": "Екошкіра з тисненням під крокодила"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfAjSxQketp_3",
+      "DfAjSxQketp_0"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколадний"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfAjSxQketp_5",
+      "DfAjSxQketp_13",
+      "DfAjSxQketp_8",
+      "DfAjSxQketp_10"
+     ]
+    }
+   ],
+   "photos": [
+    "DfAjSxQketp_3",
+    "DfAjSxQketp_0",
+    "DfAjSxQketp_5",
+    "DfAjSxQketp_13",
+    "DfAjSxQketp_8",
+    "DfAjSxQketp_10"
+   ],
+   "source": "DfAjSxQketp",
+   "date": "2026-10-27",
+   "isNew": false
+  },
+  {
+   "slug": "shtany-klosh",
+   "cat": "bottoms",
+   "fabric": "ecoleather",
+   "name": {
+    "ru": "Штани кльош з екошкіри, 110 см"
+   },
+   "price": 1100,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Високі дівчата, це для вас: штани кльош із подовженою довжиною 110 см. Декоративна смужка по центру кожної штанини візуально видовжує силует."
+   },
+   "details": [
+    {
+     "ru": "Довжина 110 см"
+    },
+    {
+     "ru": "Кольори: чорний · шоколадний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dffygb_RBHf_f4",
+      "Dffygb_RBHf_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "Dffygb_RBHf_f4",
+    "Dffygb_RBHf_f7"
+   ],
+   "source": "Dffygb_RBHf",
+   "date": "2026-11-08",
+   "isNew": false
+  },
+  {
+   "slug": "shtany-priami",
+   "cat": "bottoms",
+   "fabric": "ecoleather",
+   "name": {
+    "ru": "Прямі штани з екошкіри"
+   },
+   "price": 850,
+   "prices": {},
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "44–46"
+   ],
+   "lead": {
+    "ru": "М’які, приємні до тіла штани з екошкіри прямого крою — з мереживом, гольфом чи светром."
+   },
+   "details": [
+    {
+     "ru": "Кольори: чорний · шоколадний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfApq9CkYOc_9",
+      "DfApq9CkYOc_8",
+      "DfApq9CkYOc_10"
+     ]
+    }
+   ],
+   "photos": [
+    "DfApq9CkYOc_9",
+    "DfApq9CkYOc_8",
+    "DfApq9CkYOc_10"
+   ],
+   "source": "DfApq9CkYOc",
+   "date": "2026-10-27",
+   "isNew": false
+  }
+ ],
+ "fabrics": {
+  "satin": {
+   "ru": "Сатин і атлас"
+  },
+  "sequin": {
+   "ru": "Паєтки і пір’я"
+  },
+  "jacquard": {
+   "ru": "Жакард"
+  },
+  "knit": {
+   "ru": "Трикотаж"
+  },
+  "cashmere": {
+   "ru": "Кашемір"
+  },
+  "wool": {
+   "ru": "Вовна і твід"
+  },
+  "fleece": {
+   "ru": "Фліс"
+  },
+  "ecoleather": {
+   "ru": "Екошкіра"
+  },
+  "lace": {
+   "ru": "Мереживо і сітка"
+  },
+  "fur": {
+   "ru": "Еко-хутро"
+  },
+  "puff": {
+   "ru": "Аеро Пух"
+  },
+  "flannel": {
+   "ru": "Фланель"
+  }
+ },
+ "cats": [
+  {
+   "id": "dresses",
+   "name": {
+    "ru": "Сукні"
+   },
+   "lead": {
+    "ru": "Вечірні, коктейльні та на щодень"
+   },
+   "cover": "DgpK5qwId07_f0"
+  },
+  {
+   "id": "suits",
+   "name": {
+    "ru": "Костюми"
+   },
+   "lead": {
+    "ru": "Кашемір, твід, трикотаж і фліс"
+   },
+   "cover": "DfCgGUGCGUW_0"
+  },
+  {
+   "id": "outer",
+   "name": {
+    "ru": "Верхній одяг"
+   },
+   "lead": {
+    "ru": "Куртки, хутро, жакети, кардигани"
+   },
+   "cover": "DhIMoQjvlz1_f5"
+  },
+  {
+   "id": "knit",
+   "name": {
+    "ru": "Светри та кофти"
+   },
+   "lead": {
+    "ru": "Трикотаж, фліс і сорочки"
+   },
+   "cover": "Dg-ufcbxPes_f2"
+  },
+  {
+   "id": "tops",
+   "name": {
+    "ru": "Корсети та топи"
+   },
+   "lead": {
+    "ru": "Корсети, лонги, гольфи, мереживо"
+   },
+   "cover": "Dg3GwnpobuR_f1"
+  },
+  {
+   "id": "bottoms",
+   "name": {
+    "ru": "Спідниці та штани"
+   },
+   "lead": {
+    "ru": "Екошкіра, паєтки, ажур"
+   },
+   "cover": "DfNne6wkXpQ_0"
+  }
+ ],
+ "ed": {
+  "DgpK5qwId07_f0": [
+   720,
+   1280
+  ],
+  "Dg3DwPrxsNc_f9": [
+   720,
+   1280
+  ],
+  "Dguj4KKCa3D_f2": [
+   720,
+   1280
+  ],
+  "DhQoEFvvcat_f2": [
+   720,
+   1280
+  ],
+  "DfCgGUGCGUW_0": [
+   1080,
+   1440
+  ],
+  "Dgm_vftMHs-_f6": [
+   720,
+   1280
+  ],
+  "DhIMoQjvlz1_f5": [
+   720,
+   896
+  ],
+  "Dg94OlmouqK_f5": [
+   720,
+   922
+  ],
+  "Dg-ufcbxPes_f2": [
+   720,
+   1280
+  ],
+  "DgsxKdDsYvP_f2": [
+   720,
+   1280
+  ],
+  "DfAeuuhEeec_0": [
+   1080,
+   1440
+  ],
+  "Df22AoRohMh_f9": [
+   720,
+   1280
+  ],
+  "DgdI74MMwEs_f8": [
+   720,
+   1280
+  ],
+  "DhGRfXqokOM_f6": [
+   720,
+   1280
+  ],
+  "DhEHuEmRxw4_f1": [
+   720,
+   1280
+  ],
+  "Dg4sONyvEMe_f2": [
+   720,
+   1280
+  ],
+  "DhILdLWvIq0_f5": [
+   720,
+   1280
+  ],
+  "DhKX-tFPhot_f3": [
+   720,
+   1280
+  ],
+  "DfIdsjxkT19_1": [
+   1080,
+   1440
+  ],
+  "DfAznL9EUJq_0": [
+   1080,
+   1440
+  ],
+  "Dgr5hzXM4sf_f1": [
+   720,
+   1280
+  ],
+  "DfIe3wOkUcw_4": [
+   1080,
+   1440
+  ],
+  "DgekDVOstKH_f8": [
+   720,
+   1280
+  ]
+ }
+}

@@ -1,0 +1,377 @@
+"""IMARI catalogue — curated by hand from Instagram @imari_ua (posts 26.10 – 22.12.2026, showroom in Калуш).
+
+Prices, sizes, colours and fabrics come from the captions; nothing is invented. Where a caption gives no price the
+product has price=None («Ціну уточнюйте в Direct»). Photos: carousel shots (1080×1440) and reel frames with the burnt-in
+IMARI watermark painted out (research/wm.py + wm2.py). Names of other houses («у стилі відомого бренду», replicas) are
+not repeated on the site. When a caption lists more colours than were photographed, the photographed ones become
+swatches and the full palette goes into details.
+colors — (id, name, hex, [photo ids]);  fabric — key of FABRICS;  cat — CATS.  Several posts of one model are merged.
+"""
+
+RATIO = 3 / 4
+NEW_FROM = "2026-12-05"
+
+CATS = [
+    ("dresses", "Сукні", "Вечірні, коктейльні та на щодень", "DgpK5qwId07_f0"),
+    ("suits", "Костюми", "Кашемір, твід, трикотаж і фліс", "DfCgGUGCGUW_0"),
+    ("outer", "Верхній одяг", "Куртки, хутро, жакети, кардигани", "DhIMoQjvlz1_f5"),
+    ("knit", "Светри та кофти", "Трикотаж, фліс і сорочки", "Dg-ufcbxPes_f2"),
+    ("tops", "Корсети та топи", "Корсети, лонги, гольфи, мереживо", "Dg3GwnpobuR_f1"),
+    ("bottoms", "Спідниці та штани", "Екошкіра, паєтки, ажур", "DfNne6wkXpQ_0"),
+]
+
+FABRICS = {
+    "satin": "Сатин і атлас",
+    "sequin": "Паєтки і пір’я",
+    "jacquard": "Жакард",
+    "knit": "Трикотаж",
+    "cashmere": "Кашемір",
+    "wool": "Вовна і твід",
+    "fleece": "Фліс",
+    "ecoleather": "Екошкіра",
+    "lace": "Мереживо і сітка",
+    "fur": "Еко-хутро",
+    "puff": "Аеро Пух",
+    "flannel": "Фланель",
+}
+
+# vertical crop focus for 3:4 cards (0 = top, 1 = bottom)
+FOCUS = {}
+# fractional boxes cut before the ratio crop — drop captions burnt into reel frames
+CROP = {f"DfCewkmItTR_f{k}": (0, 0, 1, 0.66) for k in (1, 4, 9, 6)}
+CROP.update({f"DhLTeeUP4YE_f{k}": (0, 0, 1, 0.64) for k in (1, 3, 4, 5, 6, 8)})
+CROP.update({f"Dg94OlmouqK_f{k}": (0, 0, 1, 0.72) for k in (0, 3, 5, 9)})
+CROP.update({f"DhIMoQjvlz1_f{k}": (0, 0, 1, 0.7) for k in range(1, 10)})
+# fractional boxes painted out with OpenCV inpaint
+FIX = {}
+
+# colours
+BLACK, WHITE, MILK, BEIGE, CREAM = "#141414", "#f7f5f0", "#ece4d6", "#d6c2a8", "#efe6cf"
+CHOCO, MOCHA, DARKCHOCO, CAMEL, BROWN = "#4a2c22", "#8a6e5c", "#2e1c16", "#b08a64", "#6b4532"
+BORDO, RED, WINE, PINK, CHAMPAGNE = "#5c1424", "#b3121b", "#6e1427", "#e9b7c6", "#e8d9bf"
+GREY, LIGHTGREY, GREEN, SKY, AUBERGINE, LEMON, GOLD = "#7d7c7a", "#c9c9c7", "#2f4a3a", "#b9cfe6", "#4a2340", "#efe3a0", "#c8a45a"
+OLIVE = "#5d6b3c"
+
+UNI = ["Універсальний"]
+
+
+def P(code, *ix):
+    return [f"{code}_{i}" for i in ix]
+
+
+def F(code, *ix):
+    return [f"{code}_f{i}" for i in ix]
+
+
+def palette(s):
+    return f"Кольори: {s}"
+
+
+PRODUCTS = [
+    # ════════════════════════════ СУКНІ ════════════════════════════
+    dict(slug="suknia-amour", cat="dresses", fabric="satin", name="Сукня AMOUR", price=None, sizes=["XS", "S", "M", "L"],
+         colors=[("black", "Чорний", BLACK, F("Dguj4KKCa3D", 2, 0, 5, 3))],
+         lead="Розкішна корсетна сукня, яка підкреслює силует і закохує з першого погляду. Ідеальна посадка, ніжне драпірування, пір’я по лінії декольте та щільний сатин Lux.",
+         details=["Щільний сатин Lux", "Корсетна посадка, шнурування на спинці", "Довжина — на зріст 155–174 см",
+                  palette("чорний · червоний")],
+         source="Dguj4KKCa3D", date="2026-12-09"),
+    dict(slug="suknia-korset-chervona", cat="dresses", fabric="satin", name="Корсетна сукня зі шнуруванням", price=None, sizes=["XS", "S", "M", "L"],
+         colors=[("red", "Червоний", RED, F("DgpK5qwId07", 0, 1, 3, 6))],
+         lead="Новинка і тренд 2027: корсетний силует, виразна фактура та розкішний червоний колір. Шнурування по всій довжині дозволяє регулювати посадку й ідеально адаптувати сукню до фігури.",
+         details=["Тканина — щільний сатин LUX", "Шнурування по всій довжині — посадка регулюється"],
+         source="DgpK5qwId07", date="2026-12-07"),
+    dict(slug="suknia-lilit", cat="dresses", fabric="sequin", name="Сукня LILIT", price=None, sizes=["XS", "S", "M", "L"],
+         colors=[("choco", "Шоколад", CHOCO, F("Dg3DwPrxsNc", 9, 2, 5, 6))],
+         lead="Коли хочеться бути тією, на яку неможливо не звернути увагу. Блиск паєток, ефектне страусине пір’я на рукавах і витончене драпірування спідниці. Ідеальний вибір для новорічної ночі та особливих моментів.",
+         details=["Паєтки, страусине пір’я на рукавах", "Комфортна трикотажна підкладка", "Драпірування спідниці"],
+         source="Dg3DwPrxsNc", date="2026-12-12"),
+    dict(slug="suknia-skhidni-motyvy", cat="dresses", fabric="jacquard", name="Чорна сукня зі східними мотивами", price=None, sizes=["M"],
+         colors=[("black", "Чорний", BLACK, F("DhEHuEmRxw4", 1, 4, 8, 3))],
+         lead="Вишуканість у кожній деталі: ледь помітний квітковий принт, комір-стійка, об’ємні рукави та силует, що додає образу особливого шарму.",
+         details=["Жакард із квітковим принтом", "Доступна в розмірі M"],
+         source="DhEHuEmRxw4", date="2026-12-17"),
+    dict(slug="suknia-z-rozrizom", cat="dresses", fabric="knit", name="Сукня міді з розрізом", price=None, sizes=["XS", "S", "M"],
+         colors=[("brown", "Коричневий", BROWN, F("DhKX-tFPhot", 3, 2, 6, 5))],
+         lead="Сукня, яка ніколи не втрачає актуальності: елегантний приталений силует, тонкі бретелі та витончений розріз на одну ніжку. Та сама класика, яка завжди виглядає ефектно.",
+         details=["Приталений силует", "Розріз на одну ніжку", palette("коричневий · чорний")],
+         source="DhKX-tFPhot", date="2026-12-20"),
+    dict(slug="suknia-na-zapakh", cat="dresses", fabric="satin", name="Атласна сукня на запах", price=None, sizes=["XS", "S", "M", "L", "XXL"],
+         colors=[("choco", "Шоколад", CHOCO, F("DgsxKdDsYvP", 2, 3, 4, 9))],
+         lead="Жіночність у кожній лінії: акцентні плечики, елегантне драпірування та силует на запах, який регулює посадку під ваші параметри. Щільний сатин LUX красиво тримає форму.",
+         details=["Щільний сатин LUX", "Розширена розмірна сітка — на обхват стегон до 120 см",
+                  "Шоколад — XS, S, M, L · шампань — XXL"],
+         source="DgsxKdDsYvP", date="2026-12-08"),
+    dict(slug="suknia-lyumira", cat="dresses", fabric="ecoleather", name="Сукня «Люміра» STIMMA", price=None, sizes=[],
+         colors=[("choco", "Шоколад", CHOCO, F("DgcmrgvocvX", 6, 7, 8, 5))],
+         lead="Must-have сезону від українського бренду STIMMA: розкішний шоколадний колір, корсетний ліф, ідеальний крій та якість, у яку закохуєшся з першої примірки.",
+         details=["Український бренд STIMMA", "Наявність розміру підтвердимо в Direct"],
+         source="DgcmrgvocvX", date="2026-12-02"),
+    dict(slug="suknia-plechyky", cat="dresses", fabric="knit", name="Сукня з акцентними плечиками", price=1300, sizes=["XS", "S", "M"],
+         colors=[("black", "Чорний", BLACK, F("DffpPstx4gQ", 6, 5, 9, 2))],
+         lead="Трендовий силует, виразна лінія плечей і жіночний крій, який одразу привертає увагу. Та сама сукня, коли хочеться виглядати ефектно без зайвих деталей.",
+         details=["Еластична тканина, добре тягнеться", "Комфортно сідає по фігурі"],
+         source="DffpPstx4gQ", date="2026-11-08"),
+    dict(slug="suknia-syluetna", cat="dresses", fabric="knit", name="Силуетна сукня максі", price=1120, sizes=["S", "M"],
+         colors=[("choco", "Шоколадний", CHOCO, F("DffvLyixoOm", 6, 2, 7, 3))],
+         lead="Силуетна сукня, яка красиво підкреслює фігуру. З корсетом образ стає ще виразнішим — жіночно, стильно й дуже ефектно.",
+         details=["Довгий рукав, розріз ззаду", palette("чорний · шоколадний"), "Корсет до сукні — 990 грн"],
+         source="DffvLyixoOm", date="2026-11-08"),
+
+    # ════════════════════════════ КОСТЮМИ ════════════════════════════
+    dict(slug="kostium-skhidnyi", cat="suits", fabric="jacquard", name="Костюм із настроєм Сходу", price=None, sizes=["XS–S", "M–L", "XL"],
+         colors=[("black", "Чорний", BLACK, F("DhQoEFvvcat", 2, 0, 9, 7))],
+         lead="Ніжний квітковий принт і стильний акцент — страусине пір’я, яке за бажанням можна зняти, змінюючи настрій образу. Жакет на запах із поясом і штани палаццо на м’якій резинці.",
+         details=["Пір’я на жакеті знімається", "Штани палаццо на м’якій резинці — без перетискання талії"],
+         source="DhQoEFvvcat", date="2026-12-22"),
+    dict(slug="kostium-tvid", cat="suits", fabric="wool", name="Твідовий костюм: жилетка і палаццо", price=2850, sizes=["S/M/L"],
+         colors=[("brown", "Коричневий", BROWN, F("Dgm_vftMHs-", 6, 5, 7, 8))],
+         lead="Елегантність і комфорт: жилетка на ґудзиках і декоративних застібках та штани-палаццо з еластичною резинкою позаду. Продуманий крій, який гарно сідає на різні типи фігури.",
+         details=["Розмір універсальний — S/M/L", "Палаццо з резинкою позаду",
+                  palette("коричневий · чорний · молочний із квітковим принтом · сірий без принта")],
+         source="Dgm_vftMHs-", date="2026-12-06"),
+    dict(slug="kostium-vovna", cat="suits", fabric="wool", name="Костюм із вовною: жилетка і палаццо", price=3100, sizes=[],
+         colors=[("milk", "Молочний", MILK, F("Df2bTlrRhnj", 3, 2, 6, 9)),
+                 ("choco", "Шоколадний", CHOCO, F("Df7vqcox_p6", 3, 9, 8))],
+         lead="Костюм зі щільної тканини з додаванням вовни — для стильних і теплих образів сезону. Штани палаццо з комфортною резинкою позаду та жилетка на кнопках із трендовими об’ємними кишенями.",
+         details=["Щільна тканина з додаванням вовни", "Жилетка на кнопках з об’ємними кишенями",
+                  "Лонг або гольф із сітки до костюма — 650 грн"],
+         source="Df7vqcox_p6", date="2026-11-19"),
+    dict(slug="kostium-kashemir-kant", cat="suits", fabric="cashmere", name="Кашеміровий костюм із кантом", price=2100, sizes=["S–M"],
+         colors=[("choco", "Шоколадний", CHOCO, P("DfCgGUGCGUW", 0, 2, 4, 3) + F("De9xmnixtm-", 1))],
+         lead="Вишуканий відтінок, тонкі лінії канту та якісна фурнітура. Кофта на блискавці й прямі штани — носіть комплектом або поєднуйте окремо.",
+         details=["М’який кашемір", "Розмір універсальний S–M", palette("шоколадний · сірий · чорний · бежевий")],
+         source="DfCgGUGCGUW", date="2026-10-28"),
+    dict(slug="kostium-kashemir-polo", cat="suits", fabric="cashmere", name="Кашеміровий костюм із коміром поло", price=2200, sizes=["S", "M", "L"],
+         colors=[("red", "Червоний", RED, P("DfAeuuhEeec", 0, 2, 5, 9)),
+                 ("black", "Чорний", BLACK, P("DfIbywFkan9", 0, 1, 3))],
+         lead="Стильна база поза часом: лаконічний крій, елегантний комірець і м’який кашемір. Комфорт, який виглядає дорого — носіть як готовий образ або поєднуйте верх і низ окремо.",
+         details=["М’який кашемір", "Розміри S, M, L (червоний — універсальний S–M–L)", "Молочний колір — 2100 грн",
+                  palette("червоний · чорний · молочний")],
+         source="DfIbywFkan9", date="2026-10-30"),
+    dict(slug="kostium-kashemir-alladin", cat="suits", fabric="cashmere", name="Кашеміровий костюм зі штанами-алладінами", price=2500, sizes=["S–M"],
+         colors=[("black", "Чорний", BLACK, P("DfCimSdiPHP", 1, 4, 5) + F("De-B_5xR6qp", 4))],
+         lead="Один костюм — безліч поєднань. Лаконічний верх на блискавці легко носити з джинсами чи спідницею, а штани-алладіни вільного крою — з обтислими лонгслівами та сорочками.",
+         details=["Кашемір", "Розмір універсальний S–M", "Ціна за комплект"],
+         source="DfCimSdiPHP", date="2026-10-28"),
+    dict(slug="kostium-flis-zip", cat="suits", fabric="fleece", name="Теплий костюм на флісі", price=2250, sizes=["S", "M", "L"],
+         colors=[("choco", "Шоколадний", CHOCO, P("DfIaZkYkTar", 0, 2, 3, 4) + F("DfFzOrNRigu", 6))],
+         lead="Шоколадний — колір, який робить навіть спортивний образ стильним. М’який фліс усередині, щільна тканина та зручний крій для прогулянок, подорожей і щоденних образів.",
+         details=["М’який фліс усередині", "Щільна тканина"],
+         source="DfIaZkYkTar", date="2026-10-30"),
+    dict(slug="kostium-flis-kapiushon", cat="suits", fabric="fleece", name="Костюм на флісі з капюшоном", price=2300, sizes=["S", "M", "L"],
+         colors=[("black", "Чорний", BLACK, P("DfIZjWzkYD0", 0, 2, 6, 4))],
+         lead="Той самий костюм, який захочеться носити щодня: теплий фліс усередині, щільна якісна тканина та зручний капюшон.",
+         details=["Теплий фліс усередині", "На моделі — S (підійде і на M)"],
+         source="DfIZjWzkYD0", date="2026-10-30"),
+    dict(slug="kostium-flis-baklazhan", cat="suits", fabric="fleece", name="Спортивний костюм на флісі", price=2500, sizes=["S", "M", "L"],
+         colors=[("aubergine", "Баклажановий", AUBERGINE, P("DfAg2ZpEZLT", 0, 5, 1, 8)),
+                 ("choco", "Шоколадний", CHOCO, F("DfFt3p9R914", 5, 7, 8))],
+         lead="Тепло зі стилем у трендовому баклажановому кольорі. Преміальна якість, м’який фліс усередині та щільна тканина для холодного сезону.",
+         details=["М’який фліс усередині", "На моделі — розмір S"],
+         source="DfAg2ZpEZLT", date="2026-10-29"),
+    dict(slug="kostium-siryi", cat="suits", fabric="knit", name="Сірий костюм", price=1990, sizes=["S", "M", "L"],
+         colors=[("grey", "Сірий", GREY, F("DfF3epeRDbS", 7, 1, 8, 4))],
+         lead="Для тих, хто любить стримані образи: стильний сірий відтінок, лаконічність і комфорт. Легко поєднується з кросівками, пальтом чи улюбленою курткою.",
+         details=["Кофта на блискавці та широкі штани", "Розміри S–L"],
+         source="DfF3epeRDbS", date="2026-10-29"),
+    dict(slug="kostium-trykotazh", cat="suits", fabric="knit", name="Трикотажний костюм", price=None, sizes=UNI,
+         colors=[("milk", "Молочний", MILK, F("DgfnkghMn8U", 6, 5))],
+         lead="Трикотажний костюм, який закохує з першого дотику: приємний до тіла, зручний і продуманий у крої. Ідеальний на кожен день, коли хочеться виглядати стильно без зайвих зусиль.",
+         details=["Різні кольори на вибір — покажемо в Direct", "Універсальний розмір"],
+         source="DgfnkghMn8U", date="2026-12-03"),
+
+    # ════════════════════════════ ВЕРХНІЙ ОДЯГ ════════════════════════════
+    dict(slug="kurtka-na-zapakh", cat="outer", fabric="puff", name="Куртка на запах з Аеро Пухом", price=None, sizes=["XS", "S", "M", "L"],
+         colors=[("milk", "Молочний", MILK, F("DhIMoQjvlz1", 1, 2, 3)),
+                 ("brown", "Коричневий", BROWN, F("DhIMoQjvlz1", 5, 4, 6)),
+                 ("black", "Чорний", BLACK, F("DhIMoQjvlz1", 8, 7, 9))],
+         lead="Стиль, комфорт і тепло в одному виробі: ефектний силует на запах із поясом і практичні кишені на магнітних застібках. Усередині — інноваційний наповнювач Аеро Пух.",
+         details=["Наповнювач Аеро Пух — тепло до −35 °C", "Зносостійкість до 5 сезонів, швидко відновлює форму",
+                  "Легкий, дихає, вологостійкість 94 %, гіпоалергенний", "Кишені на магнітних застібках"],
+         source="DhIMoQjvlz1", date="2026-12-19"),
+    dict(slug="shuba-manishka", cat="outer", fabric="fur", name="Шуба-манішка з еко-хутра", price=None, sizes=UNI,
+         colors=[("choco", "Шоколадний", CHOCO, F("Dg94OlmouqK", 5, 0, 3, 9))],
+         lead="Розкішна фактура, м’якість і приємний об’єм. Стильна деталь, яка зробить навіть простий образ особливим — носіть із поясом поверх сукні чи гольфа.",
+         details=["Якісне штучне хутро", "Розмір універсальний", palette("шоколадний · темний шоколад")],
+         source="Dg94OlmouqK", date="2026-12-15"),
+    dict(slug="kardygan-vovna", cat="outer", fabric="wool", name="Подовжений кардиган із вовною", price=None, sizes=UNI,
+         colors=[("milk", "Молочний", MILK, F("DhLTeeUP4YE", 3, 4)),
+                 ("grey", "Сірий", GREY, F("DhLTeeUP4YE", 1)),
+                 ("brown", "Коричневий", BROWN, F("DhLTeeUP4YE", 5, 6, 8))],
+         lead="Базова річ, що поєднує комфорт, тепло та стиль. У складі — шерсть, тому кардигани дуже теплі та затишні. Доповнить і повсякденні, і більш елегантні образи.",
+         details=["У складі шерсть", "Універсальний розмір", palette("світло-сірий · сірий · бежевий · коричневий · молочний")],
+         source="DhLTeeUP4YE", date="2026-12-20"),
+    dict(slug="zhaket-korychnevyi", cat="outer", fabric="wool", name="Приталений жакет", price=None, sizes=[],
+         colors=[("brown", "Коричневий", BROWN, F("Dg-dDuvoyJ_", 1, 0, 3, 4))],
+         lead="Коричневий жакет із виразними плечима — у поєднанні зі шоколадною спідницею з екошкіри та лонгслівом із напівпрозорої сітки. Класика, фактури та сміливі акценти.",
+         details=["Образ: жакет, спідниця з екошкіри, лонгслів-сітка", "Ціну й розміри підкажемо в Direct"],
+         source="Dg-dDuvoyJ_", date="2026-12-15"),
+
+    # ════════════════════════════ СВЕТРИ ТА КОФТИ ════════════════════════════
+    dict(slug="svetr-romb", cat="knit", fabric="knit", name="Подовжений светр у ромб", price=None, sizes=UNI,
+         colors=[("grey", "Сірий з бордо", LIGHTGREY, F("Dg-ufcbxPes", 2, 5, 3, 9))],
+         lead="Подовжений светр на ґудзиках із трендовим принтом у ромб — стильна класика з настроєм преміального бренду. Вільний силует і безліч можливостей для поєднань.",
+         details=["Вільний силует", "Універсальний розмір", "Кількість обмежена"],
+         source="Dg-ufcbxPes", date="2026-12-15"),
+    dict(slug="svetr-kin", cat="knit", fabric="knit", name="Светр із принтом коня", price=1750, sizes=UNI,
+         colors=[("milk", "Молочний", MILK, F("DgekDVOstKH", 8, 9, 6))],
+         lead="Молочний светр із виразним бордовим принтом коня — стильна деталь, яка зробить ваш образ особливим. М’який, актуальний і легко поєднується з базовими речами.",
+         details=["Лосини без штрипки до светра — 700 грн"],
+         source="DgekDVOstKH", date="2026-12-03"),
+    dict(slug="svetr-gorokh", cat="knit", fabric="knit", name="Светр у великий горох", price=1050, sizes=["S–L"],
+         colors=[("brown", "Коричневий з рожевим", BROWN, F("DfCewkmItTR", 1, 4, 9, 6))],
+         lead="Великий горох — один із найефектніших принтів сезону. Светр із коміром на блискавці додає образу настрою та характеру.",
+         details=["Універсальний розмір S–L", palette("коричневий із рожевим горохом · червоний із червоним горохом")],
+         source="DfCewkmItTR", date="2026-10-28"),
+    dict(slug="svetr-miakyi", cat="knit", fabric="knit", name="М’який светр", price=950, sizes=UNI,
+         colors=[("white", "Білий", WHITE, P("DfDM8zUEUSG", 0, 1, 3))],
+         lead="Жодне фото чи відео не передає, наскільки цей светр гарний у реальності: неймовірно м’який, якісний і приємний на дотик. Носіть із джинсами, штанами з екошкіри чи спідницею.",
+         details=["Преміальна якість", "Універсальний розмір", palette("білий · чорний · лимонний")],
+         source="DfDM8zUEUSG", date="2026-10-28"),
+    dict(slug="kofta-zamok-rubchyk", cat="knit", fabric="knit", name="Кофта на замку в рубчик", price=650, sizes=["XS–S"],
+         colors=[("white", "Білий", WHITE, P("DfIe3wOkUcw", 0, 2, 1)),
+                 ("green", "Зелений", OLIVE, P("DfIe3wOkUcw", 4, 3, 5))],
+         lead="Стильна, зручна та легко поєднується з джинсами й базовими штанами. Ідеальний варіант на кожен день.",
+         details=["Рубчик, застібка-блискавка"],
+         source="DfIe3wOkUcw", date="2026-10-30"),
+    dict(slug="kofta-pogony", cat="knit", fabric="knit", name="Кофта на замку зі шкіряними вставками", price=1150, sizes=["S", "M", "L"],
+         colors=[("red", "Червоний", RED, P("DfIdsjxkT19", 1, 2, 0)),
+                 ("black", "Чорний", BLACK, P("DfIdsjxkT19", 6, 4, 5)),
+                 ("choco", "Шоколадний", CHOCO, P("DfIdsjxkT19", 7, 8, 9))],
+         lead="Модель із характером: шкіряні вставки на плечах у стилі погонів, якісна фурнітура та зручна застібка на блискавці. Лаконічна, але з родзинкою.",
+         details=["Шкіряні вставки на плечах", "Якісна фурнітура"],
+         source="DfIdsjxkT19", date="2026-10-30"),
+    dict(slug="kofta-blakytna", cat="knit", fabric="knit", name="Кофта на замку в рубчик, блакитна", price=850, sizes=["S–M"],
+         colors=[("sky", "Блакитний", SKY, P("DfChZISiABY", 0, 3, 1, 7))],
+         lead="Стильна база на кожен день — лаконічна, зручна й універсальна. Особливо гарно виглядає зі штанами з екошкіри та кашеміровими.",
+         details=[palette("блакитний · чорний")],
+         source="DfChZISiABY", date="2026-10-28"),
+    dict(slug="kofta-teddy-zebra", cat="knit", fabric="fleece", name="Кофта Teddy Zebra", price=950, sizes=UNI,
+         colors=[("zebra", "Зебра", MOCHA, F("DffhJGCx6Ea", 5, 2, 6, 9))],
+         lead="Трендовий принт, м’яка фактура та той самий акцент, який робить образ особливим. Стильна, затишна й дуже приємна до тіла.",
+         details=["Лосини на флісі зі штрипкою — 750 грн"],
+         source="DffhJGCx6Ea", date="2026-11-08"),
+    dict(slug="fliska-zatiazhky", cat="knit", fabric="fleece", name="Флісова кофта із затяжками", price=1050, sizes=["S", "M", "L"],
+         colors=[("beige", "Бежевий", BEIGE, F("Dffw2nYx6oZ", 2, 4, 5, 3))],
+         lead="Затяжки з обох боків регулюють довжину: носіть оверсайз або створюйте коротший силует. Тепла, м’яка і стильна.",
+         details=[palette("молочний · бежевий · чорний · кемел")],
+         source="Dffw2nYx6oZ", date="2026-11-08"),
+    dict(slug="fliska-zamok", cat="knit", fabric="fleece", name="Фліска на блискавці", price=1050, sizes=UNI,
+         colors=[("milk", "Молочний", MILK, F("DffnXwERQ94", 6, 7, 4, 9))],
+         lead="М’яка, тепла та надзвичайно комфортна — саме та річ, яку захочеться брати із собою всюди.",
+         details=["Розмір універсальний", palette("молочний · шоколадний"), "Чорний комбінезон під фліску — 1260 грн"],
+         source="DffnXwERQ94", date="2026-11-08"),
+    dict(slug="kofta-piria", cat="knit", fabric="knit", name="Кофта з пір’ям на рукавах", price=1650, sizes=["XS", "S", "M"],
+         colors=[("milk", "Молочний", MILK, F("Dgw8PtjImzF", 1, 0, 3, 4))],
+         lead="Кофта на ґудзиках із ніжним пір’ям на рукавах — деталь, яка додає образу особливого шарму.",
+         details=[palette("молочний · коричневий · бордовий"), "Штани кльош з екошкіри — 1100 грн"],
+         source="Dgw8PtjImzF", date="2026-12-10"),
+    dict(slug="sorochka-klitynka", cat="knit", fabric="flannel", name="Картата сорочка", price=1050, sizes=UNI,
+         colors=[("green", "Зелений", GREEN, P("DfAznL9EUJq", 0, 3, 6, 1))],
+         lead="Клітинка, яка завжди в тренді: м’яка сорочка вільного крою, з якою легко створювати стильні образи на кожен день — із лосинами чи штанами з екошкіри.",
+         details=["Натуральна тканина українського виробництва (фланель)", "Універсальний розмір 42–46", palette("зелений · червоний")],
+         source="DfAznL9EUJq", date="2026-10-27"),
+
+    # ════════════════════════════ КОРСЕТИ ТА ТОПИ ════════════════════════════
+    dict(slug="long-merezhyvo-korset", cat="tops", fabric="lace", name="Мереживний лонг із корсетними застібками", price=None, sizes=["XS", "S", "M", "L"],
+         colors=[("white", "Білий", WHITE, F("DhILdLWvIq0", 4, 5, 7, 8))],
+         lead="Жіночність і характер: ніжний білий мереживний лонг із корсетними застібками. Зі штанами з екошкіри у глибокому винному відтінку — контраст фактур і справді ефектний образ.",
+         details=["Лонг — XS–L", "Комплект лонг + штани з екошкіри (S–M) — 2150 грн"],
+         source="DhILdLWvIq0", date="2026-12-19"),
+    dict(slug="korset-stimma", cat="tops", fabric="satin", name="Корсет STIMMA", price=1999, sizes=["XS", "S", "M", "L", "XL"],
+         colors=[("milk", "Молочний", MILK, F("Dg3GwnpobuR", 1, 5, 6, 2))],
+         lead="Корсет від українського бренду STIMMA — витончений акцент, який красиво підкреслює силует. З лосинами зі штрипкою — жіночно і комфортно.",
+         details=["Український бренд STIMMA", "Лосини зі штрипкою (S–XL) — 800 грн: молочний, бежевий, чорний, бордо, коричневий"],
+         source="Dg3GwnpobuR", date="2026-12-12"),
+    dict(slug="korset-atlasnyi", cat="tops", fabric="satin", name="Атласний корсет", price=2400, sizes=["XS", "S", "M", "L", "XL"],
+         colors=[("black", "Чорний", BLACK, F("Dgr5hzXM4sf", 1, 2, 5, 3))],
+         lead="Корсет, який закохує з першої примірки — один із найактуальніших трендів сезону. Легко стилізувати зі штанами чи спідницями.",
+         details=["Шнурування на спинці", "Спідниця з екошкіри STIMMA до корсета — 1799 грн"],
+         source="Dgr5hzXM4sf", date="2026-12-08"),
+    dict(slug="komplekt-korset-spidnytsia", cat="tops", fabric="jacquard", name="Комплект: корсет і спідниця", price=None, sizes=["XS", "S", "M", "L", "XL"],
+         colors=[("black", "Чорний", BLACK, F("Dg4sONyvEMe", 5, 8, 1, 7))],
+         lead="Стильний комплект від українського бренду: корсет і спідниця з розрізом у глибокому чорному кольорі з делікатним вибитим квітковим принтом.",
+         details=["Український бренд", "Можна придбати комплектом або окремо"],
+         source="Dg4sONyvEMe", date="2026-12-13"),
+    dict(slug="long-kaminci", cat="tops", fabric="lace", name="Лонг із камінцями", price=850, sizes=[],
+         colors=[("black", "Чорний", BLACK, F("DgqITUkCP-0", 1, 0, 4, 3))],
+         lead="Неймовірне сяйво, яке одразу привертає увагу: лонг із напівпрозорої сітки з камінцями. Зі спідницею з екошкіри — стильно, зручно й легко.",
+         details=["Сітка з камінцями"],
+         source="DgqITUkCP-0", date="2026-12-07"),
+    dict(slug="korset-klasychnyi", cat="tops", fabric="satin", name="Корсет", price=990, sizes=["S", "M", "L"],
+         colors=[("milk", "Молочний", MILK, F("DffiITjx9l-", 5, 4, 6, 7))],
+         lead="Той самий акцент, який легко стилізувати в різних образах: із сорочками, сукнями, джинсами або спідницями. Додає образу жіночності та виразності.",
+         details=[palette("молочний · шоколадний · чорний"), "Образ на свято: лонгслів-сітка 650 + корсет 990 + штани кльош 1100 = 2740 грн"],
+         source="DffxjTUo9XF", date="2026-11-08"),
+    dict(slug="longsliv-sitka", cat="tops", fabric="lace", name="Лонгслів із сітки", price=650, sizes=["XS", "S", "M", "L"],
+         colors=[("milk", "Молочний", MILK, F("Dffs_7XRkze", 8, 9, 7))],
+         lead="Легкий, стильний і водночас дуже ефектний елемент образу. Ідеально поєднується як із базовими речами, так і з акцентними образами.",
+         details=[palette("бежевий · молочний · шоколадний")],
+         source="Dffs_7XRkze", date="2026-11-08"),
+    dict(slug="golf-plechyky", cat="tops", fabric="knit", name="Гольф із плечиками", price=720, sizes=["42–46"],
+         colors=[("bordo", "Бордо", BORDO, P("DfNne6wkXpQ", 4, 1, 8)),
+                 ("choco", "Шоколадний", CHOCO, P("DfAjSxQketp", 9, 11, 7)),
+                 ("black", "Чорний", BLACK, P("DfAjSxQketp", 4, 1))],
+         lead="Стильна база з характером: трендові плечики формують красивий силует, горловина додає елегантності, а виріз для пальчика — стильний акцент у деталях.",
+         details=["Трикотаж «масло»", "Розмір 42–46 (S, M)"],
+         source="DfAjSxQketp", date="2026-10-27"),
+    dict(slug="top-merezhyvnyi", cat="tops", fabric="lace", name="Мереживний топ", price=700, sizes=["42–46"],
+         colors=[("black", "Чорний", BLACK, P("DfApq9CkYOc", 2, 1, 7, 4))],
+         lead="Тренд, який варто приміряти: стрейч-гіпюр красиво облягає фігуру, приємний до тіла та добре тягнеться. Носіть із джинсами, класичними штанами чи жакетом.",
+         details=["Стрейч-гіпюр"],
+         source="DfApq9CkYOc", date="2026-10-27"),
+
+    # ════════════════════════════ СПІДНИЦІ ТА ШТАНИ ════════════════════════════
+    dict(slug="spidnytsia-paietky", cat="bottoms", fabric="sequin", name="Міні-спідниця в золотих паєтках", price=None, sizes=["XS", "S", "M", "L"],
+         colors=[("gold", "Золото", GOLD, F("DhGRfXqokOM", 5, 6, 9, 3))],
+         lead="Образ, який точно не залишиться непоміченим: трендова мініспідниця в золотих паєтках, якісно виконана та з ідеальною посадкою — не підтягується під час руху.",
+         details=["Шоколадний лонгслів до спідниці — XS–3XL"],
+         source="DhGRfXqokOM", date="2026-12-18"),
+    dict(slug="spidnytsia-shorty", cat="bottoms", fabric="lace", name="Спідниця-шорти з ажуром", price=None, sizes=["XS", "S", "M"],
+         colors=[("black", "Чорний", BLACK, F("DhBJKgLouPW", 3, 4, 8, 5))],
+         lead="Для сміливих і впевнених: чорна спідниця-шорти з ажурним верхнім шаром та ефектною задньою розпоркою. З молочним корсетом на блискавці — два контрастні кольори й оригінальний крій.",
+         details=["Корсет до образу — XS, S, M, L, XL"],
+         source="DhBJKgLouPW", date="2026-12-16"),
+    dict(slug="spidnytsia-stimma", cat="bottoms", fabric="ecoleather", name="Спідниця з екошкіри STIMMA", price=1799, sizes=["XS", "S", "M", "L", "XL"],
+         colors=[("black", "Чорний", BLACK, F("Dgr5hzXM4sf", 6, 4) + F("DgqITUkCP-0", 5, 6))],
+         lead="Спідниця міді з екошкіри українського бренду STIMMA: акцентний розріз, комфортна посадка та універсальність у поєднаннях. Якість преміальна.",
+         details=["Український бренд STIMMA", "Акцентний розріз"],
+         source="DgqITUkCP-0", date="2026-12-07"),
+    dict(slug="shtany-ekoshkira", cat="bottoms", fabric="ecoleather", name="Штани з екошкіри", price=1000, sizes=["S", "M"],
+         colors=[("wine", "Винний", WINE, P("DfNne6wkXpQ", 0, 2, 3, 7))],
+         lead="Стильний винний відтінок, який привертає увагу. Прямі штани з високою посадкою — база, яка робить образ дорогим.",
+         details=["Довжина 114 см, внутрішній шов 85 см", palette("чорний · молочний · винний · шоколадний · бордо")],
+         source="DfNne6wkXpQ", date="2026-11-01"),
+    dict(slug="shtany-krokodyl", cat="bottoms", fabric="ecoleather", name="Штани з екошкіри під крокодила", price=1000, sizes=["42–44", "44–46"],
+         colors=[("black", "Чорний", BLACK, P("DfAjSxQketp", 3, 0)),
+                 ("choco", "Шоколадний", CHOCO, P("DfAjSxQketp", 5, 13, 8, 10))],
+         lead="Екошкіра з тисненням під крокодила — фактура, яка одразу додає образу характеру. Два кольори — два настрої.",
+         details=["Екошкіра з тисненням під крокодила"],
+         source="DfAjSxQketp", date="2026-10-27"),
+    dict(slug="shtany-klosh", cat="bottoms", fabric="ecoleather", name="Штани кльош з екошкіри, 110 см", price=1100, sizes=["S", "M"],
+         colors=[("black", "Чорний", BLACK, F("Dffygb_RBHf", 4, 7))],
+         lead="Високі дівчата, це для вас: штани кльош із подовженою довжиною 110 см. Декоративна смужка по центру кожної штанини візуально видовжує силует.",
+         details=["Довжина 110 см", palette("чорний · шоколадний")],
+         source="Dffygb_RBHf", date="2026-11-08"),
+    dict(slug="shtany-priami", cat="bottoms", fabric="ecoleather", name="Прямі штани з екошкіри", price=850, sizes=["42–44", "44–46"],
+         colors=[("black", "Чорний", BLACK, P("DfApq9CkYOc", 9, 8, 10))],
+         lead="М’які, приємні до тіла штани з екошкіри прямого крою — з мереживом, гольфом чи светром.",
+         details=[palette("чорний · шоколадний")],
+         source="DfApq9CkYOc", date="2026-10-27"),
+]
+
+for _p in PRODUCTS:
+    _p.setdefault("new", _p["date"] >= NEW_FROM)
+
+# editorial photos (native ratio) → public/images/ed: hero, tiles, banners, about mosaic
+ED = [
+    # hero: 3 slides × 3 frames
+    "DgpK5qwId07_f0", "Dg3DwPrxsNc_f9", "Dguj4KKCa3D_f2",
+    "DhQoEFvvcat_f2", "DfCgGUGCGUW_0", "Dgm_vftMHs-_f6",
+    "DhIMoQjvlz1_f5", "Dg94OlmouqK_f5", "Dg-ufcbxPes_f2",
+    # big tiles, banners, showroom
+    "DgsxKdDsYvP_f2", "DfAeuuhEeec_0", "Df22AoRohMh_f9", "DgdI74MMwEs_f8",
+    "DhGRfXqokOM_f6", "DhEHuEmRxw4_f1", "Dg4sONyvEMe_f2", "DhILdLWvIq0_f5",
+    # about mosaic
+    "DhKX-tFPhot_f3", "DfIdsjxkT19_1", "DfAznL9EUJq_0", "Dgr5hzXM4sf_f1", "DfIe3wOkUcw_4", "DgekDVOstKH_f8",
+]
